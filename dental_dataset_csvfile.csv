@@ -1,0 +1,7 @@
+Class_Name,Number_of_Images,Modality
+Caries,21,RVG
+Impacted_Teeth,23,OPG
+Periapical_Diseases,23,RVG
+Periodontitis,27,RVG
+Normal_Teeth,32,RVG
+Total,126,RVG and OPG
