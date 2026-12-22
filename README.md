@@ -127,12 +127,12 @@ Dental-RVG-and-OPG-X-ray-Image-Dataset-for-Multi-Disease-Classification/
 
 DATA AVAILABILITY
 
-The dataset is publicly available through this GitHub repository.
+The dataset is publicly available on GitHub and archived in Zenodo. The permanent DOI for the dataset is https://doi.org/10.5281/zenodo.25525194.
 
 GitHub Repository:
 [https://github.com/Mithila59/Dental-RVG-and-OPG-X-ray-Image-Dataset-for-Multi-Disease-Classification](https://github.com/Mithila59/Dental-RVG-and-OPG-X-ray-Image-Dataset-for-Multi-Disease-Classification)
 
-Zenodo DOI:
+Zenodo DOI: https://doi.org/10.5281/zenodo.25525194
 
 
 Research Dataset | Dental Image Processing | Deep Learning | RVG | OPG
