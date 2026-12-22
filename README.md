@@ -134,5 +134,8 @@ GitHub Repository:
 
 Zenodo DOI: https://doi.org/10.5281/zenodo.25525194
 
+Dataset Citation
+Mithila, S. A., Joy, A. H., Billah, M. M., & Rabbany, G. (2026). A Multi-Disease Dental RVG & OPG X-ray Image Dataset for Detection and Classification Using Deep Learning (Version v1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25525194
+
 
 Research Dataset | Dental Image Processing | Deep Learning | RVG | OPG
